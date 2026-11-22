@@ -1,18 +1,15 @@
 [package]
-name = "nightcycle/package"
-description = "A package!"
-version = "0.1.0"
+name = "nightcycle/noise"
+description = "Seeded noise maps for Luau: white, value, perlin, simplex, cellular, edge and voronoi"
+version = "2.0.0"
 authors = ["CJ Oyer <coyer@nightcycle.us>"]
+license = "Apache-2.0"
 realm = "shared"
-registry = "https://github.com/upliftgames/wally-index"
-exclude = ["Packages", ".vscode"]
+registry = "https://github.com/UpliftGames/wally-index"
+# only the library ships: stories, benchmarks, tests and media stay in the repo
+exclude = ["**"]
+include = ["src", "src/**", "default.project.json", "wally.toml", "LICENSE", "README.md"]
 
-[dependencies]
-Draw = "nightcycle/draw@1.0.6"
-Maid = "nightcycle/maid@1.1.4"
-ServiceProxy = "nightcycle/service-proxy@1.0.0"
-Signal = "nightcycle/signal@1.0.2"
-Spring = "nightcycle/spring@1.0.0"
-TableUtil = "nightcycle/table-util@2.0.0"
-HashUtil = "boatbomber/hashlib@1.0.0"
-Queue = "nightcycle/queue@2.3.0"
+[dev-dependencies]
+UILabs = "pepeeltoro41/ui-labs@2.4.2"
+LibMP = "ewanophobia/libmp-mirror@1.1.1"

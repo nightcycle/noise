@@ -1,22 +1,16 @@
-
-
-# Directories
-out/**
-Packages/**
-types
-lints
-tests/lsp/**
-tests/selene/**
-
-# Files
+# Installed and generated
+Packages/
+DevPackages/
+build/
+.tools/
 sourcemap.json
-wally.lock
-package-lock.json
-keys.txt
 
-# File types
-*.lock
-*.gitconfig
+# Places are built from dev.project.json (lune run scripts/build)
+*.rbxl
 *.rbxlx
-*.lock
+*.rbxl.lock
+*.rbxlx.lock
 
+# Never commit credentials
+keys.txt
+*.gitconfig

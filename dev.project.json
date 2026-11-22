@@ -1,15 +1,16 @@
 {
-	"name": "test",
-	"tree": {
-	  "$className": "DataModel",
-	  "ReplicatedStorage": {
-	    "$className": "ReplicatedStorage",
-	    "Packages": {
-		 "$path": "Packages",
-		 "package": {
-		   "$path": "src"
-		 }
-	    }
-	  }
-	}
-   }
+  "name": "noise-dev",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "noise": {
+        "$className": "Folder",
+        "src": { "$path": "src" },
+        "stories": { "$path": "stories" },
+        "bench": { "$path": "bench" },
+        "tests": { "$path": "tests" },
+        "DevPackages": { "$path": "DevPackages" }
+      }
+    }
+  }
+}
